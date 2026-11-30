@@ -183,6 +183,39 @@ export const STATIC_PROFILE_DATA: Profile = {
         ],
         status: "certified",
       },
+      {
+        title: "Developer Portals for Platform Engineers",
+        issuer: "Platform Engineering University",
+        issueDate: "November 2026",
+        credentialId: "33061319-704c-4648-8f9e-473fa069faef",
+        credentialUrl:
+          "https://www.virtualbadge.io/certificate-validator?credential=33061319-704c-4648-8f9e-473fa069faef",
+        badgeUrl:
+          "https://blob.virtualbadge.io/cert-7i0cdiyjrlquidbf-spkj/openbadges/badges/33061319-704c-4648-8f9e-473fa069faef.png",
+        skills: [
+          "Platform Engineering",
+          "Developer Portals",
+          "Internal Developer Platforms",
+        ],
+        status: "certified",
+      },
+      {
+        title: "Intro to Agentic Engineering Platforms",
+        issuer: "Platform Engineering University",
+        issueDate: "November 2026",
+        credentialId: "7cca13c8-40ec-4ac1-823a-845f2905143a",
+        credentialUrl:
+          "https://www.virtualbadge.io/certificate-validator?credential=7cca13c8-40ec-4ac1-823a-845f2905143a",
+        badgeUrl:
+          "https://blob.virtualbadge.io/cert-7wfb8pwflpplhnry-lhwm/openbadges/badges/7cca13c8-40ec-4ac1-823a-845f2905143a.png",
+        skills: [
+          "Agentic Engineering",
+          "AI Agents",
+          "Platform Engineering",
+          "Internal Developer Platforms",
+        ],
+        status: "certified",
+      },
     ],
   },
   social: [
